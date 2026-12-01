@@ -6,9 +6,7 @@ compatibility_date = "2026-11-24"
 directory = "./public"
 binding = "ASSETS"
 
-# STEP 2 (after the site is live): create a D1 database in Cloudflare, then remove the "#" from the
-# 4 lines below and replace the id with your database's ID.
-# [[d1_databases]]
-# binding = "DB"
-# database_name = "house-of-zar-db"
-# database_id = "PASTE_YOUR_DATABASE_ID_HERE"
+[[d1_databases]]
+binding = "DB"
+database_name = "house-of-zar-db"
+database_id = "6de4ff3c-c9a6-44c0-8ff4-a2e25ece9938"
